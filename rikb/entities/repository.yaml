@@ -1,0 +1,21 @@
+---
+id: REPO-001
+type: repository
+name: python_programs
+purpose: The first-pass source inventory establishes package-based project, test sources.
+repository_type:
+  - package-based project
+  - test sources
+languages_by_file_extension:
+  Python: 2
+source_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

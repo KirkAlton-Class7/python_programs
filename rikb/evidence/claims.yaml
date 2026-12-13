@@ -1,0 +1,58 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Python requirements is tracked at requirements.txt.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+  - id: CLAIM-002
+    statement: Python source file is tracked at hydro_buddy_v1.py.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+  - id: CLAIM-003
+    statement: Test source file is tracked at test_hydro_buddy_v1.py.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+  - id: CLAIM-004
+    statement: The source revision contains 4 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:42Z'
+      valid_for_source_commit: 4dd84d4d2552761734c1e699c18294d52c773084

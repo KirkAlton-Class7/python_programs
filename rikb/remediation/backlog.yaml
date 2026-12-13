@@ -1,0 +1,9 @@
+---
+remediations:
+  - id: REM-001
+    finding_id: FIND-001
+    objective: Review the root README and add the project purpose and a verified entry point
+      if missing.
+    success_criteria: A teammate can locate the first project-specific instructions from
+      the root README.
+    status: proposed

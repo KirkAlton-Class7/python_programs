@@ -1,0 +1,23 @@
+---
+components:
+  - id: COMP-001
+    type: manifest
+    name: Python requirements
+    repo_relative_path: requirements.txt
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: source
+    name: Python source file
+    repo_relative_path: hydro_buddy_v1.py
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: test
+    name: Test source file
+    repo_relative_path: test_hydro_buddy_v1.py
+    evidence:
+      - EVID-004
+    file_id: FILE-003

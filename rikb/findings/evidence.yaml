@@ -1,0 +1,5 @@
+---
+finding_evidence:
+  - finding_id: FIND-001
+    evidence_ids:
+      - EVID-001

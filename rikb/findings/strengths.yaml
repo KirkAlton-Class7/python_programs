@@ -1,0 +1,6 @@
+---
+strengths:
+  - id: STR-002
+    observation: Test assets can be located from the committed tree.
+    evidence:
+      - EVID-004

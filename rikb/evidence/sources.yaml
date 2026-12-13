@@ -1,0 +1,28 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: manifest
+    version_or_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+    related_evidence:
+      - EVID-002
+    repo_relative_path: requirements.txt
+    git_blob: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  - id: SRC-003
+    type: source
+    version_or_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+    related_evidence:
+      - EVID-003
+    repo_relative_path: hydro_buddy_v1.py
+    git_blob: ba995abb633db4670c7e54bf717cd240ff2fbeb7
+  - id: SRC-004
+    type: test
+    version_or_commit: 4dd84d4d2552761734c1e699c18294d52c773084
+    related_evidence:
+      - EVID-004
+    repo_relative_path: test_hydro_buddy_v1.py
+    git_blob: 55e0ac910f6ad6ffbe3348d857c5aa660a9af172

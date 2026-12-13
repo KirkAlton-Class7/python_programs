@@ -1,0 +1,26 @@
+---
+observations:
+  - id: EVID-001
+    type: git_metadata
+    source_id: SRC-001
+    quote_or_summary: The source revision contains 4 regular tracked files.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High
+  - id: EVID-002
+    type: manifest
+    source_id: SRC-002
+    quote_or_summary: Python requirements is present at the cited revision.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High
+  - id: EVID-003
+    type: source
+    source_id: SRC-003
+    quote_or_summary: Python source file is present at the cited revision.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High
+  - id: EVID-004
+    type: test
+    source_id: SRC-004
+    quote_or_summary: Test source file is present at the cited revision.
+    observed_at: '2026-12-13T18:49:42Z'
+    confidence: High

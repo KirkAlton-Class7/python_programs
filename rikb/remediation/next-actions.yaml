@@ -1,0 +1,5 @@
+---
+prioritized_remediations:
+  - REM-001
+next_verification: Follow one real use case from a cited entry point and record its observed
+  outcome.
